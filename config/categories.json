@@ -1,0 +1,61 @@
+{
+  "categories": {
+    "moneyOut": [
+      {
+        "key": "cleaning",
+        "name": "Cleaning Service",
+        "icon": "🧹",
+        "type": "out"
+      },
+      {
+        "key": "rent",
+        "name": "Rent House",
+        "icon": "🏠",
+        "type": "out"
+      },
+      {
+        "key": "management",
+        "name": "Management Fee",
+        "icon": "🔧",
+        "type": "out"
+      }
+    ],
+    "moneyIn": [
+      {
+        "key": "rental1",
+        "name": "Rental - House 1",
+        "icon": "🏘️",
+        "type": "in"
+      },
+      {
+        "key": "rental2",
+        "name": "Rental - House 2",
+        "icon": "🏘️",
+        "type": "in"
+      }
+    ]
+  },
+  "bankAccounts": [
+    {
+      "id": "vcb-123456789",
+      "name": "VCB - *****6789",
+      "bank": "970436",
+      "accountNo": "1234567890",
+      "accountName": "NGUYEN VAN A"
+    },
+    {
+      "id": "tcb-987654321",
+      "name": "Techcombank - *****4321",
+      "bank": "970407",
+      "accountNo": "9876543210",
+      "accountName": "NGUYEN VAN A"
+    },
+    {
+      "id": "mb-456789123",
+      "name": "MBBank - *****9123",
+      "bank": "970422",
+      "accountNo": "4567891230",
+      "accountName": "NGUYEN VAN A"
+    }
+  ]
+}
